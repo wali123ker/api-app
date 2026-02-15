@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor de Gastos con API</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<h1>Gestor de gastos</h1>
+
+<div id="total"></div>
+<div id="formulario-container"></div>
+<div id="listado-container"></div>
+
+<template id="template-gasto">
+    <div class="gasto-box">
+        <div><strong>Descripción:</strong> <span class="desc"></span></div>
+        <div><strong>Valor:</strong> <span class="valor"></span> €</div>
+        <div><strong>Fecha:</strong> <span class="fecha"></span></div>
+        <div><strong>Etiquetas:</strong> <span class="etiquetas"></span></div>
+        <div class="botones">
+            <button class="btn-editar">Editar</button>
+            <button class="btn-borrar">Borrar</button>
+            <form class="form-editar" style="margin-top:10px; display:none;">
+                <input type="text" name="descripcion" placeholder="Descripción"><br>
+                <input type="number" step="0.01" name="valor" placeholder="Valor"><br>
+                <input type="date" name="fecha"><br>
+                <input type="text" name="etiquetas" placeholder="etiquetas separadas por ,"><br>
+                <button type="submit">Guardar</button>
+                <button type="button" class="cancelar">Cancelar</button>
+            </form>
+        </div>
+    </div>
+</template>
+
+
+<script type="module" src="./js/gestionPresupuestoWebV2.js"></script>
+
+</body>
+</html>
